@@ -1,0 +1,42 @@
+@font-face{font-family:Newsreader;src:url('fonts/newsreader-latin-wght-normal.woff2') format('woff2');font-weight:200 800;font-display:swap}
+:root{
+  --font-inter:'Helvetica Neue',Arial,'PingFang SC','Noto Sans SC Variable';
+  --font-newsreader:Newsreader,'Songti SC','Noto Sans SC Variable';
+  --font-jetbrains:Menlo;
+  color-scheme:light;background:var(--color-bg-alt);color:var(--color-fg)
+}
+:root.dark{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;padding-top:var(--header-height);font:var(--text-md)/1.7 var(--font-body)}
+html[lang=en] [lang=zh-Hans],html[lang=zh-Hans] [lang=en]{display:none}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--color-focus-ring);outline-offset:3px}
+button{border:0;cursor:pointer;color:inherit;padding:0;background:none;font:500 var(--text-ui) var(--font-display);display:grid;place-items:center;min-height:44px;min-width:44px}
+.nav-links{display:flex}
+button:hover,.site-logo:hover,footer a:hover{color:var(--color-accent)}
+#theme{margin:0 -.7rem 0 -1rem}
+#top{scroll-margin-top:var(--header-height)}
+.about-content p a,.project a{
+ color:var(--color-accent);text-decoration:underline;text-decoration-color:var(--color-accent-underline);
+ text-decoration-thickness:1px;text-underline-offset:.18em
+}
+.about-content p a:hover,.project a:hover{text-decoration-thickness:2px}
+.about-content p,.log-entry-body{font-size:var(--text-md)}
+.about-section-nav .section-nav-row{gap:clamp(0px,2vw,1rem)}
+.project+.project{margin-top:1.85rem}
+.project h3{font:500 var(--text-base)/1.5 var(--font-display);margin:0 0 .45rem;letter-spacing:-.015em}
+footer{display:flex;justify-content:space-between;align-items:center;margin-top:4rem;border-top:1px solid var(--color-border);padding:1rem 0;color:var(--color-fg-light);font:var(--text-ui) var(--font-display)}
+footer a{padding:.75rem 0}
+:root[lang=zh-Hans] .about-content{line-height:1.88}
+:root[lang=zh-Hans] .about-content p,:root[lang=zh-Hans] .log-entry-body{font-family:'PingFang SC','Noto Sans SC Variable',sans-serif;font-size:1.025rem}
+@media(max-width:640px){
+ .nav-links{gap:clamp(.5rem,3.5vw,1.25rem)}
+ #theme{margin-left:-.7rem}
+ .site-brand{min-width:32px}
+ .logo-name{display:none!important}
+ .logo-text{display:block!important}
+ .section-nav-row{justify-content:space-between}
+ .section-nav-link{font-size:clamp(.72rem,3.4vw,.82rem);padding:0 .4rem}
+ .page-title{font-size:2.55rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

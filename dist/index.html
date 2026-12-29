@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chun Pak (Daniel) Tsang · Penn State</title>
+<meta property="og:title" content="Daniel Tsang | Finance, student leadership and product development">
+<meta property="og:description" content="Explore a campus check-in system, an interview scheduler and a classroom acquisition model.">
+<meta property="og:type" content="website">
+<meta name="description" content="Daniel Tsang studies finance at Penn State and builds tools for campus events.">
+<script src="appearance.js"></script>
+<link rel="icon" href="d.svg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="template.css">
+<link rel="stylesheet" href="about.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="work.css">
+<script defer src="projects.js"></script><script defer src="valuation.js"></script><script defer src="cube.js"></script>
+<script defer src="ucsa/demo.js"></script>
+<script defer src="studios.js"></script>
+<script defer src="isea-schedule.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#top"><span lang="en">Skip to content</span><span lang="zh-Hans">跳到正文</span></a>
+<header class="site-header">
+<div class="site-brand"><a class="site-logo" href="#top" title="Home" aria-label="Chun Pak (Daniel) Tsang · Home"><span class="logo-text">dt</span><span class="logo-name"><span lang="en">Chun Pak (Daniel) Tsang</span><span lang="zh-Hans">曾隽栢（Daniel）</span></span></a></div>
+<nav class="nav-links" aria-label="Navigation">
+<a class="nav-link" href="#top"><span lang="en">About</span><span lang="zh-Hans">关于</span></a>
+<a class="nav-link" href="#projects"><span lang="en">Projects</span><span lang="zh-Hans">项目</span></a>
+<a class="nav-link" href="#portfolio"><span lang="en">Portfolio</span><span lang="zh-Hans">作品集</span></a>
+<a class="nav-link" href="#resume"><span lang="en">Résumé</span><span lang="zh-Hans">简历</span></a>
+<a class="nav-link" href="#contact"><span lang="en">Contact</span><span lang="zh-Hans">联系我</span></a></nav><div class="actions"><button id="language"><span lang="en">中文</span><span lang="zh-Hans">EN</span></button>
+<button id="theme" type="button"></button>
+</div>
+</header>
+<div class="page-container">
+<main id="top" class="page-main" tabindex="-1">
+<noscript><p>Daniel Tsang · Penn State Finance</p><p>Please enable JavaScript to explore my work.</p></noscript>
+<section id="welcome" hidden>
+<div class="invitation">
+<h1><span lang="en">How do you know Daniel?</span><span lang="zh-Hans">你和 Daniel 是怎么认识的？</span></h1>
+<div class="choices">
+<a href="#hr"><span lang="en">I’m hiring. I’ve seen his résumé.</span><span lang="zh-Hans">我是 HR，刚看过他的简历。</span></a>
+<a href="#friend"><span lang="en">We’re friends. I’m here to fact-check.</span><span lang="zh-Hans">我是他朋友，来看看他吹牛没。</span></a>
+<a href="#idle"><span lang="en">I have five minutes to kill.</span><span lang="zh-Hans">我闲着，想看看他在忙什么。</span></a>
+<a href="#intro"><span lang="en">Daniel who?</span><span lang="zh-Hans">Daniel 是哪位？</span></a>
+<a href="#lost"><span lang="en">I meant to click something else.</span><span lang="zh-Hans">其实，我点错了。</span></a>
+</div></div>
+<div id="art">
+<div class="cube-stage">
+<canvas tabindex="0" aria-describedby="cube-how"></canvas>
+<button type="button" class="spin-left" hidden><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5 3 10l5 5M3 10h12a5 5 0 0 1 0 10h-2"/></svg></button>
+<button type="button" class="spin-right" hidden><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 5 5 5-5 5m5-5H9a5 5 0 0 0 0 10h2"/></svg></button>
+<details class="cube-help">
+<summary><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 16c0-3-3.5-3.6-3.5-8a6.5 6.5 0 1 1 13 0c0 4.4-3.5 5-3.5 8Z"/><path d="M9.5 19h5m-4 3h3M12 16v-5l-2-2m2 2 2-2"/></svg></summary>
+<div id="cube-how">
+<strong><span lang="en">Cube controls</span><span lang="zh-Hans">魔方按键</span></strong>
+<div class="cube-keys">
+<span><kbd>U</kbd><span lang="en">Up</span><span lang="zh-Hans">上面</span></span><span><kbd>D</kbd><span lang="en">Down</span><span lang="zh-Hans">下面</span></span>
+<span><kbd>F</kbd><span lang="en">Front</span><span lang="zh-Hans">前面</span></span><span><kbd>B</kbd><span lang="en">Back</span><span lang="zh-Hans">后面</span></span>
+<span><kbd>L</kbd><span lang="en">Left</span><span lang="zh-Hans">左面</span></span><span><kbd>R</kbd><span lang="en">Right</span><span lang="zh-Hans">右面</span></span>
+</div>
+<p><span lang="en">Press a key to turn that face clockwise. Hold Shift to reverse. T also turns the top, and Shift + T turns it back.</span><span lang="zh-Hans">正对该面看，单按顺时针转，按住 Shift 逆转。比如 T 转顶层，Shift + T 转回去。</span></p>
+<p><kbd>Q</kbd> / <kbd>E</kbd> <span lang="en">Rotate the whole cube 90° left / right.</span><span lang="zh-Hans">整个魔方左转 / 右转 90°。</span></p>
+<p><span lang="en">Drag to look around. Tap a face to turn it. The first turn after scrambling starts a five-minute round.</span><span lang="zh-Hans">拖动查看，点一下转面。打乱后从第一步开始计时，每局 5 分钟。</span></p>
+</div></details></div>
+<div class="cube-line"><span class="cube-clock" hidden></span><button class="shuffle" type="button"></button><button type="button" class="cube-reset" hidden><span lang="en">Reset</span><span lang="zh-Hans">复位</span></button></div>
+<div class="cube-tools" hidden><div class="cube-message" role="status"></div><div class="cube-faces"><button type="button" data-turn="U">U</button><button type="button" data-turn="R">R</button><button type="button" data-turn="F">F</button><button type="button" data-turn="D">D</button><button type="button" data-turn="L">L</button><button type="button" data-turn="B">B</button><button type="button" class="reverse" aria-pressed="false"><span lang="en">Reverse</span><span lang="zh-Hans">反转</span> ↶</button></div></div>
+
+</div>
+</section>
+<section id="intro" class="read detour" hidden>
+<h1 class="page-title"><span class="hello-line" aria-hidden="true"><span id="typed-hello">Hello,</span></span><span lang="en">I’m Daniel.</span><span lang="zh-Hans">我是 Daniel。</span></h1>
+<p><span lang="en">I’m a senior studying finance at Penn State. I was born in Hong Kong, lived in Wuhan and Fujian as a kid, then went back to Hong Kong for school. High school took me to Singapore and college brought me to the US.</span><span lang="zh-Hans">我在 Penn State 读大四，主修金融。我在香港出生，小时候在武汉和福建都住过，后来回香港读书。高中去了新加坡，大学又跑到了美国。</span></p>
+<p><span lang="en">Lately I’ve been experimenting with two kinds of AI agents. I want my personal assistant, Qianyu, to remember how I like to do things. For project work, I pick agents much like I’d put together an event team. Who’s done something similar? Where would a second pair of eyes help?</span><span lang="zh-Hans">最近我在搭自己的 AI Agent 系统。我希望个人助理千玉能慢慢记住我的习惯。做项目时，我挑 AI 助手的思路和安排活动现场的人手很像。谁做过类似的事？哪一步值得再找一个人来复核？</span></p>
+<p><span lang="en">When I have a little downtime, I play a couple of rounds of Valorant. I love photography, scuba diving and getting out on the water in a sailboat. I also snowboard, hike and play just about anything with a ball, from basketball to golf.</span><span lang="zh-Hans">闲下来我会打两把三角洲。我喜欢摄影，也很爱潜水、坐帆船出海。平时还喜欢爬山、滑单板。球类运动我也玩得挺杂，从篮球、羽毛球到高尔夫，都喜欢。</span></p>
+<p><span lang="en">I’m always up for learning a new sport. If you’re a player short or want to teach me your favorite one, <a href="#contact">count me in</a>.</span><span lang="zh-Hans">我一直很期待学点新运动。要是你们打球正好缺个人，或者有什么好玩的想带我入坑，随时<a href="#contact">叫上我</a>。</span></p>
+<div class="exits"><a href="#top"><span lang="en">More about me →</span><span lang="zh-Hans">继续认识我 →</span></a></div>
+</section>
+<section id="lost" class="read detour" hidden>
+<div class="lost-choice">
+<h1 class="page-title"><span class="strike"><span lang="en">While you’re here,</span><span lang="zh-Hans">来都来了，</span></span><span class="strike"><span lang="en"> lend a hand?</span><span lang="zh-Hans">帮我干会儿活吧</span></span></h1>
+<div class="exits"><a href="#work/events/demo"><span lang="en">I’ll check tickets →</span><span lang="zh-Hans">我来验票 →</span></a></div>
+</div>
+<div class="lost-choice">
+<h2 class="page-title corrected"><span lang="en">Welcome!</span><span lang="zh-Hans">欢迎光临。</span></h2>
+<div class="exits"><a href="#intro"><span lang="en">Meet Daniel →</span><span lang="zh-Hans">了解一下 Daniel →</span></a></div>
+</div>
+</section>
+<section id="hr" class="read detour" hidden>
+<h1 class="page-title"><span lang="en">Hello, thanks for taking the time to get to know me.</span><span lang="zh-Hans">你好，很高兴您愿意花时间了解我。</span></h1>
+<p><label for="hint"><span lang="en">Can I ask for a hint? What would you most like to see in my work?</span><span lang="zh-Hans">方便给我透个题吗？您最想从我的项目里看到哪项能力？</span></label></p>
+<div class="hint-line">
+<textarea id="hint" rows="2" maxlength="300" autocomplete="off"></textarea>
+<div class="hint-actions">
+<button type="button" id="send-hint" hidden><span lang="en">Send hint ↑</span><span lang="zh-Hans">送出提示 ↑</span></button>
+<a href="#top" id="skip-hint"><span lang="en">Skip →</span><span lang="zh-Hans">跳过 →</span></a>
+</div></div>
+<div id="hint-status" class="message-status" role="status"></div>
+</section>
+<section id="friend" class="read detour" hidden>
+<h1 class="page-title" aria-live="polite"><span lang="en">Hello.</span><span lang="zh-Hans">你好。</span></h1>
+<p id="friend-line"></p>
+<div class="exits"><button type="button" id="next-hello"><span lang="en">Next page →</span><span lang="zh-Hans">下一页 →</span></button><a href="#top" class="fact-skip"><span lang="en">Skip to the fact-check →</span><span lang="zh-Hans">跳过，去查查他吹了什么牛 →</span></a></div>
+</section>
+<section id="idle" class="read detour" hidden>
+<div class="daydream" aria-hidden="true"><i></i><i></i></div>
+<h1 class="page-title"><span lang="en">Loading</span><span lang="zh-Hans">加载中</span><span class="ellipsis" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></h1>
+<div class="exits"><a href="#top"><span lang="en">See what I’ve been up to →</span><span lang="zh-Hans">看我在忙什么 →</span></a></div>
+</section>
+<section id="about" hidden>
+<h1 class="page-title"><span lang="en">Chun Pak (Daniel) Tsang</span><span lang="zh-Hans">曾隽栢（Daniel）</span></h1>
+<div class="read bio">
+<p><span lang="en">I’m Daniel, a finance major at Penn State with a minor in information systems management. I’ve interned at Tianfeng Securities and Cinda Financial Leasing, and I serve as president of the United Chinese Student Association (UCSA) at Penn State. I plan to work in Hong Kong after graduating in May 2027.</span><span lang="zh-Hans">我叫 Daniel，在宾夕法尼亚州立大学主修金融，辅修信息系统管理。我曾在天风证券和信达金融租赁实习，现任宾州州立大学中国学联联盟（UCSA）主席。我预计 2027 年 5 月毕业，之后计划回香港工作。</span></p>
+<div class="exits"><a href="#resume"><span lang="en">Résumé →</span><span lang="zh-Hans">简历 →</span></a><a href="#projects"><span lang="en">Projects →</span><span lang="zh-Hans">项目 →</span></a><a href="#portfolio"><span lang="en">Portfolio →</span><span lang="zh-Hans">作品集 →</span></a><a href="#contact"><span lang="en">Get in touch →</span><span lang="zh-Hans">联系我 →</span></a></div>
+<h2 class="roles"><span lang="en">About me</span><span lang="zh-Hans">关于我</span></h2>
+<div class="profile">
+<article aria-labelledby="topic-finance">
+<h3 id="topic-finance"><a href="#portfolio/finance"><span lang="en">Financial Analysis</span><span lang="zh-Hans">金融分析</span> <span aria-hidden="true">→</span></a></h3>
+<p><span lang="en">When two companies report similar profits, I want to know how each one earned the money, when it will actually come in and what might keep it from arriving. Following those questions is my favorite way into an unfamiliar industry.</span><span lang="zh-Hans">两家公司报告的利润相近，我会接着看它们各自靠什么赚钱、这笔钱什么时候能收回来，以及回款面临哪些风险。顺着这些问题去了解一个陌生的行业，是我最享受的研究过程。</span></p>
+<p><span lang="en">At Tianfeng Securities, I learned to trace news about a bond issuer back to the original disclosures. At Cinda, my introduction to aircraft leasing started with a question I’d never thought to ask. Why would an airline lease an engine separately from the plane?</span><span lang="zh-Hans">在天风证券做债券内核实习时，我学着从一则关于发行人的新闻，一路查到最初的披露文件。到了信达金租，我是从一个以前从没想过的问题开始了解航空租赁的。航空公司为什么会单独租一台发动机？</span></p>
+<p><span lang="en">I’ve learned to <strong>weigh and verify sources</strong> before drawing conclusions. Before explaining a difference between peers, I check their filings and regulatory notices to make sure I’m comparing like with like. In a simulated acquisition at Penn State, I varied our valuation assumptions one at a time to see which ones could change our recommendation.</span><span lang="zh-Hans">这些经历让我更懂得如何<strong>筛选和核实信息</strong>。比较同行时，我会先回到财报和监管公告里核对数据口径，再判断差异是否真的来自经营。在 Penn State 的模拟并购项目里，我也会逐项调整估值假设，看看哪些变化足以让我们重新考虑原来的建议。</span></p>
+</article>
+<article aria-labelledby="topic-students">
+<h3 id="topic-students"><a href="#portfolio/leadership"><span lang="en">Student Organizations</span><span lang="zh-Hans">学生组织</span> <span aria-hidden="true">→</span></a></h3>
+<p><span lang="en">I’m at my best <strong>coordinating teams on site</strong>. I can pick up a plan quickly, and I pay particular attention to the handoffs between teams. Even when every team has done its part, something can still fall through the cracks.</span><span lang="zh-Hans">我最擅长的是<strong>现场统筹</strong>。拿到一份活动方案，我能很快理清全场的安排，尤其会留意各组交接的地方。有时候，每一组都完成了自己的任务，中间却还有一件事没人接手。</span></p>
+<p><span lang="en">At a campus singing competition, I came to help on the day of the final. The judges needed time to tally the votes, and the organizers still had a sponsor video to show. I suggested playing it during the count, wrote a few lines for the host and checked with the venue crew that the video was ready to go.</span><span lang="zh-Hans">有一次，我在校园歌唱比赛决赛当天才到场帮忙。评委需要时间统计票数，主办方又有一段赞助商视频还没安排播放。我建议把视频放在计票的空档，给主持人写好串词，再和场馆工作人员确认播放准备就绪。</span></p>
+<p><span lang="en">I joined UCSA’s predecessor as a volunteer and now serve as UCSA president. What’s kept me involved goes back to my first year, when older students I’d never met took the time to tell me how they’d found internships. Today, I work with other student associations, alumni and employers to make those conversations easier for the next student to start.</span><span lang="zh-Hans">从学联活动部的一名普通成员到今天担任 UCSA 主席，我一直记得大一找实习时，那些素不相识却愿意花时间回答我问题的学长学姐。现在我和其他学校的学联、校友和企业一起筹办活动，也希望后来的人更容易找到可以请教的前辈。</span></p>
+</article>
+<article aria-labelledby="topic-products">
+<h3 id="topic-products"><a href="#portfolio/technology"><span lang="en">Product Development</span><span lang="zh-Hans">产品开发</span> <span aria-hidden="true">→</span></a></h3>
+<p><span lang="en">Even when a product does 95% of what I want, I’ll happily spend dozens of hours building the last 5%. I love being able to decide exactly how something should look and how it should work.</span><span lang="zh-Hans">即使现成的产品已经满足了我 95% 的需求，我可能还是愿意花上几十个小时，把剩下的 5% 做出来。从界面到每一步操作，我都很享受亲手把它做成自己想要的样子。</span></p>
+<p><span lang="en">I’m good at <strong>turning rough ideas into prototypes</strong> that people can try. I walk through the steps from each person’s point of view. If we take a question off a form, will a volunteer have to chase down the answer later? That’s often where I find a way to save both people time.</span><span lang="zh-Hans">我擅长<strong>把模糊的想法做成原型</strong>，让人能上手试用。设计时，我会站在每个受影响的人的角度走一遍。比如，报名表上少填一项，工作人员会不会就得挨个去问？我想找到一个让双方都省事的办法。</span></p>
+<p><span lang="en">For a long time, I could picture a product in much more detail than I could build it. With AI and existing software, I can now build a first version myself, put it in someone’s hands and see where they hesitate. That’s usually what I work on next.</span><span lang="zh-Hans">以前，我能把想要的产品描述得很具体，技术上却未必做得出来。现在借助 AI 和现有的工具，我可以自己做出第一版，交给真正会用它的人试一试。他们在哪一步停下来犹豫，往往就是我下一次想改的地方。</span></p>
+</article>
+</div>
+<p class="background"><span lang="en">I was born in Hong Kong, lived in Wuhan and Fujian, and went to school in Hong Kong and Singapore. I speak Cantonese, Mandarin, English and Minnan Chinese. Outside of school, I enjoy photography, snowboarding and golf.</span><span lang="zh-Hans">我出生在香港，小时候在武汉和福建都住过，后来在香港和新加坡读书。我会说粤语、普通话、英语和闽南语。课余我喜欢摄影、滑单板，也喜欢打高尔夫。</span></p>
+<div class="exits"><a href="#intro"><span lang="en">Outside of school →</span><span lang="zh-Hans">课余的我 →</span></a><a href="#contact"><span lang="en">Get in touch →</span><span lang="zh-Hans">联系我 →</span></a></div>
+</div>
+</section>
+<section id="projects" hidden>
+<header class="introhead"><h1 class="page-title"><span lang="en">Projects</span><span lang="zh-Hans">项目</span></h1><a href="#portfolio"><span lang="en">Full index →</span><span lang="zh-Hans">全部作品 →</span></a></header>
+<div id="selected"></div>
+</section>
+<section id="resume" hidden>
+<header class="introhead"><h1 class="page-title"><span lang="en">Résumé</span><span lang="zh-Hans">简历</span></h1><div class="files"><button type="button" class="pdf" id="resume-network" aria-haspopup="dialog">LinkedIn</button><a class="pdf" href="https://github.com/D4ncpt" rel="noopener" target="_blank">GitHub ↗</a></div></header>
+<nav class="cv-nav"><a href="#resume"><span lang="en">All</span><span lang="zh-Hans">全部</span></a> <a href="#resume/education"><span lang="en">Education</span><span lang="zh-Hans">教育</span></a> <a href="#resume/internships"><span lang="en">Internships</span><span lang="zh-Hans">实习</span></a> <a href="#resume/projects"><span lang="en">Projects</span><span lang="zh-Hans">项目</span></a> <a href="#resume/leadership"><span lang="en">Leadership</span><span lang="zh-Hans">组织经历</span></a> <a href="#resume/skills"><span lang="en">Skills</span><span lang="zh-Hans">技能</span></a></nav>
+<div class="read cv">
+<section id="cv-education"><h2><span lang="en">Education</span><span lang="zh-Hans">教育经历</span></h2>
+<article>
+<h3><span lang="en">The Pennsylvania State University, Smeal College of Business</span><span lang="zh-Hans">宾夕法尼亚州立大学，斯密尔商学院</span><small><span lang="en">University Park, PA · Aug 2023 – May 2027 (expected)</span><span lang="zh-Hans">美国 · 2023.08 – 2027.05（预计）</span></small></h3>
+<ul lang="en"><li>Bachelor of Science in Finance, Minor in Information Systems Management, Dean's List</li><li>Relevant Coursework: Corporate Finance, Security Analysis &amp; Portfolio Management, FinTech, Business Analytics, Data Analytics</li></ul>
+<ul lang="zh-Hans"><li>理学学士 | 专业：金融，辅修：信息系统管理 | 连续多学期院长名单</li><li>核心课程：公司金融、金融科技、投资管理、商业分析、数据分析、市场营销、微观/宏观经济分析</li></ul>
+<div class="refs"><a href="#work/ma"><span lang="en">FIN 405 · M&A</span><span lang="zh-Hans">FIN 405 · 并购分析</span></a><a href="#work/hotel"><span lang="en">MIS 301 · Tableau</span><span lang="zh-Hans">MIS 301 · Tableau 酒店分析</span></a></div>
+</article>
+<article>
+<h3><span lang="en">Stamford American International School (SAIS)</span><span lang="zh-Hans">新加坡斯坦福美国国际学校（SAIS）</span><small><span lang="en">Singapore · Dec 2019 – May 2023</span><span lang="zh-Hans">新加坡 · 2019.12 – 2023.05</span></small></h3>
+<ul lang="en"><li>High School Diploma, Dean's List (Junior &amp; Senior Year)</li></ul>
+<ul lang="zh-Hans"><li>校内荣誉：12 年级院长名单，11 年级荣誉榜单</li></ul>
+<div class="refs"><a href="#work/studios"><span lang="en">Stamford Studios</span><span lang="zh-Hans">Stamford Studios 校园直播</span></a><a href="#work/market"><span lang="en">Switchx3</span><span lang="zh-Hans">Switchx3 校园交易平台</span></a></div>
+</article>
+</section>
+<section id="cv-internships"><h2><span lang="en">Professional Experience</span><span lang="zh-Hans">实习经历</span></h2>
+<article class="cv-entry" id="row-aviation">
+<h3><a class="cv-toggle" aria-expanded="false" aria-controls="more-aviation" href="#resume/aviation"><span lang="en">Cinda Financial Leasing Co., Ltd.</span><span lang="zh-Hans">信达金融租赁股份有限公司</span></a><small><span lang="en">Aviation Division Summer Intern · Beijing, China · Jun – Aug 2026</span><span lang="zh-Hans">航空业务部暑期实习生 · 北京 · 2026.06 – 2026.08</span></small></h3>
+<ul lang="en"><li>Updated a 10-year aircraft lease model with mentor guidance; projected rental/loan cash flows and compared IRR and ROE with/without tax rebates.</li><li>Compiled an Excel benchmark log of 17 aircraft and engine deals (dates, pricing, terms) for prospective deal reviews.</li><li>Prepared lease negotiation materials and assembled 40-page lease files, catching and updating two pages with outdated valuations.</li></ul>
+<ul lang="zh-Hans"><li>交易流程分析：参与飞机租赁交易全流程分析，梳理客户、资产及合同关键条款，用于支持项目评估与决策分析</li><li>行业与信用分析：监测航空租赁市场与承租人信用及资产状况，整理行业与项目数据支持业务分析与风险判断</li><li>运营与流程支持：参与前台业务资料管理与跨部门协同流程优化，提升项目资料流转效率与信息一致性</li></ul>
+<div class="cv-extra" id="more-aviation" hidden></div>
+</article>
+<article class="cv-entry" id="row-bonds">
+<h3><a class="cv-toggle" aria-expanded="false" aria-controls="more-bonds" href="#resume/bonds"><span lang="en">Tianfeng Securities Co., Ltd.</span><span lang="zh-Hans">天风证券</span></a><small><span lang="en">Investment Banking Internal Review Summer Intern · Wuhan, China · Jul – Aug 2024</span><span lang="zh-Hans">投资银行内核部暑期实习生 · 武汉 · 2024.07 – 2024.08</span></small></h3>
+<ul lang="en"><li>Evaluated leverage, debt-service capacity, and peer positioning for an agribusiness issuer's bond review, informing internal credit approval.</li><li>Authored a risk-assessment memo on an energy issuer, synthesizing regulatory filings and operational disclosures to flag key compliance/downside risks.</li><li>Screened 1,300+ regulatory penalty announcements in Excel, extracting and indexing dozens of bond-relevant cases for internal compliance checks.</li></ul>
+<ul lang="zh-Hans"><li>信用分析：参与某猪肉行业龙头企业债券发行内核分析，提取财务数据并跟踪行业景气度与偿债能力指标</li><li>风险评估：独立分析能源企业公开信息及潜在风险敞口，从监管、经营及舆情维度构建风险评估体系并形成内部报告</li><li>数据结构化：整理并结构化1,300+条监管处罚及问询公告，按行业与风险类型分类建立数据库支持债券分析</li></ul>
+<div class="refs"><a href="#work/coins"><span lang="en">Financial literacy workshop slides</span><span lang="zh-Hans">金融科普课件</span></a></div>
+<div class="cv-extra" id="more-bonds" hidden></div>
+</article>
+</section>
+<section id="cv-projects"><h2><span lang="en">Project Experience</span><span lang="zh-Hans">项目经历</span></h2>
+<article class="cv-entry" id="row-ma">
+<h3><a class="cv-toggle" aria-expanded="false" aria-controls="more-ma" href="#resume/ma"><span lang="en">FIN 405 M&A Project</span><span lang="zh-Hans">FIN 405 并购课程项目</span></a><small><span lang="en">Analyst / Team Lead · University Park, PA · Jan – May 2026</span><span lang="zh-Hans">分析师 / 组长 · 美国 · 2026.01 – 2026.05</span></small></h3>
+<ul lang="en"><li>Built DCF/APV models across FCF, WACC, and synergy scenarios, cross-checking valuation via trading comps and precedent deals.</li><li>Tested financing structures and offer-premium ranges across deal scenarios using football-field and sensitivity analyses.</li><li>Led a 3-person valuation workstream and pitched to TE Connectivity's M&amp;A team (Acquirer).</li></ul>
+<ul lang="zh-Hans"><li>项目管理：负责团队分工与进度协调，承担协同分析与交付工作，优化交易结构设计与整体推进</li><li>估值建模：构建DCF/APV 模型，预测FCF 并测算WACC，在不同税务与协同假设下进行情景分析并验证估值区间</li><li>交易结构分析：设计债务、股权及现金组合融资结构，分析不同融资安排下的回报区间、股东收益影响及价值释放逻辑</li><li>模拟路演：整合估值模型与交易结构分析，完成10 分钟投资建议汇报，提出并购逻辑与风险要点并通过TE Connectivity 北美M&amp;A 团队评审</li></ul>
+<div class="cv-extra" id="more-ma" hidden></div>
+</article>
+<article class="cv-entry" id="row-health">
+<h3><a class="cv-toggle" aria-expanded="false" aria-controls="more-health" href="#resume/health"><span lang="en">Consultant Training Program</span><span lang="zh-Hans">咨询师训练计划（Consultant Training Program）</span></a><small><span lang="en">Analyst / Trainee · United States · Aug – Nov 2025</span><span lang="zh-Hans">分析师 / 学员 · 美国 · 2025.08 – 2025.11</span></small></h3>
+<ul lang="en"><li>Designed a 3-stage digital transformation roadmap for a hospital client (pilot to enterprise/insurer rollout across 5- and 10-year horizons).</li><li>Owned the 4-pillar risk workstream (cyber/privacy, clinician adoption, financial scale-up, compliance) with tailored mitigation plans.</li><li>Synthesized structured findings and co-delivered final recommendations in a 5-person consulting team.</li></ul>
+<ul lang="zh-Hans"><li>战略分析：围绕医疗机构数字化转型完成战略分析报告，评估技术应用、运营效率与实施可行性</li><li>风险建模：构建运营、合规及财务可持续性风险分析框架，并提出对应缓解方案</li><li>业务拆解：将复杂运营问题拆解为可执行转型路径，支持客户汇报与决策讨论</li><li>投资汇报：完成15 分钟结构化全英文汇报，清晰呈现分析结论与实施建议，并参与Q&amp;A 答辩</li></ul>
+<div class="cv-extra" id="more-health" hidden></div>
+</article>
+<article>
+<h3><a href="#work/events"><span lang="en">AI-assisted development and workflow design</span><span lang="zh-Hans">AI 辅助开发与流程优化项目</span></a><small><span lang="en">Independent Developer / Project Lead · Remote · Apr 2026 – Present</span><span lang="zh-Hans">独立开发者 / 项目负责人 · 线上 · 2026.04 – 至今</span></small></h3>
+<ul lang="en"><li>Defined requirements for guests and event staff, then used AI to build, test and refine the web applications.</li><li>Launched the UCSA Mid-Autumn ticketing and QR check-in system. Check-in for 350 guests took 15 minutes, down from about 40 minutes the previous year.</li><li>Implemented single-use tickets, live prize tracking and role-based access so staff could reconcile registrations with attendance.</li><li>Built a bilingual portfolio that links résumé entries to project write-ups and interactive demos.</li></ul>
+<ul lang="zh-Hans"><li>开展项目：独立设定目标、拆解用户与工作人员需求，借助AI 完成网站开发、测试和迭代，将过往现场问题转化为可用流程。</li><li>活动落地：开发并上线UCSA 中秋晚会票务与扫码签到系统，350 人入场用时由上年约40 分钟降至15 分钟。</li><li>系统优化：实现票券单次核销、奖品领取实时记录及分级权限，支持售票与到场数据核对，减少现场人工核验。</li><li>个人网站：搭建中英双语作品集，让读者从简历直接查看项目详情、体验交互演示。</li></ul>
+<div class="refs"><a href="#work/events"><span lang="en">Try check-in</span><span lang="zh-Hans">体验扫码签到</span></a><a href="#work/portal"><span lang="en">Event website</span><span lang="zh-Hans">活动网站</span></a><a href="#portfolio"><span lang="en">Portfolio</span><span lang="zh-Hans">作品集</span></a></div>
+</article>
+</section>
+<section id="cv-leadership"><h2><span lang="en">Leadership Experience</span><span lang="zh-Hans">组织经历</span></h2>
+<article>
+<h3><a href="#org/ucsa"><span lang="en">United Chinese Student Association (UCSA)</span><span lang="zh-Hans">UCSA 宾州州立中国学生联合学联</span></a><small><span lang="en">President / Head of Outreach · United States · Aug 2023 – Present</span><span lang="zh-Hans">主席、外联部负责人 · 美国 · 2023.08 – 至今</span></small></h3>
+<ul lang="en"><li>Consolidated multi-campus Penn State chapters into UCSA to pool resources, pitching 20+ sponsors (e.g., HSBC) and securing $20,000+ in cash and venue support.</li><li>Partnered with 20+ U.S. student orgs to co-host multi-campus events, including the 500+-attendee 2026 NY China-U.S. Summit at NYU.</li><li>Led end-to-end execution for flagship events (Chinese New Year, Mid-Autumn) and built a Vercel/Supabase check-in, prize, and souvenir web app to replace manual forms/tickets.</li></ul>
+<ul lang="zh-Hans"><li>合作网络搭建：建立覆盖20+高校学生组织的合作网络，推动跨校资源整合与联合项目执行机制</li><li>大型活动统筹：参与策划2026 纽约中美峰会等跨校联合活动，负责跨组织沟通协调、资源调配与现场执行</li><li>资源赞助拓展：对接20+企业及机构，主导赞助拓展与商务沟通，累计筹集20,000+美元现金及场地资源支持活动运营</li></ul>
+<div class="refs"><a href="#work/portal"><span lang="en">UCSA website</span><span lang="zh-Hans">学联官网</span></a><a href="#work/events"><span lang="en">Mid-Autumn ticketing</span><span lang="zh-Hans">中秋票务系统</span></a><a href="#work/ops"><span lang="en">Volunteer shifts</span><span lang="zh-Hans">志愿者排班</span></a></div>
+</article>
+<article>
+<h3><a href="#org/isea"><span lang="en">International Student Empowerment Association (ISEA)</span><span lang="zh-Hans">International Student Empowerment Association（ISEA）</span></a><small><span lang="en">Deputy Director, Venture & Career Development / Project Lead · Remote · Jun 2026 – Present</span><span lang="zh-Hans">创投与发展部副部长 / 项目负责人 · 线上 · 2026.06 – 至今</span></small></h3>
+<ul lang="en"><li>Led an 8-person team to launch a virtual career fair from scratch, bringing in 60 employers and coordinating 200 interviews.</li><li>Built a two-round preference portal and a 4-party execution panel aligning employers, candidates, staff, and leadership on time slots and tasks.</li></ul>
+<ul lang="zh-Hans"><li>带领 8 人团队从零筹办线上秋招，邀请 60 家企业，协调 200 场面试。</li><li>搭建两轮志愿填报网站，独立制作四方协作表，让企业、学生、工作人员和负责人可以按时间查到各自的安排。</li></ul>
+<div class="refs"><a href="#work/isea"><span lang="en">Virtual fair</span><span lang="zh-Hans">云帆职海</span></a><a href="#work/schedule"><span lang="en">Four-way schedule</span><span lang="zh-Hans">面试四方协作表</span></a><a href="#work/shortlist"><span lang="en">Interview preferences</span><span lang="zh-Hans">面试志愿排序</span></a></div>
+</article>
+<article class="cv-entry" id="row-market">
+<h3><a class="cv-toggle" aria-expanded="false" aria-controls="more-market" href="#resume/market"><span lang="en">Switchx3 @ SAIS</span><span lang="zh-Hans">SAIS 创投 · Switchx3</span></a><small><span lang="en">Co-Founder / Chief Marketing Officer · Singapore · Sep 2020 – May 2023</span><span lang="zh-Hans">合伙人、首席市场官 · 新加坡 · 2020.09 – 2023.05</span></small></h3>
+<ul lang="en"><li>Co-founded a student marketplace facilitating campus commerce and secondhand transactions, designing end-to-end buyer and seller workflows.</li><li>Analyzed transaction data and user feedback to refine pricing and listing processes, growing monthly GMV by 200% to SGD 2,000+.</li></ul>
+<ul lang="zh-Hans"><li>产品开发：搭建校园C2C 交易平台Switchx3，设计用户交易机制与撮合流程，构建完整交易路径</li><li>运营优化：基于用户行为数据与交易记录进行分析，识别转化瓶颈并优化产品流程与用户体验</li><li>增长优化：通过产品迭代与运营优化提升平台转化效率，实现月交易规模增长200%至2,000+新币</li></ul>
+<div class="cv-extra" id="more-market" hidden></div>
+</article>
+</section>
+<section id="cv-skills"><h2><span lang="en">Additional Skills & Interests</span><span lang="zh-Hans">其他技能与兴趣</span></h2>
+<h3><span lang="en">Skills</span><span lang="zh-Hans">技能</span></h3><p><span lang="en">Excel, PowerPoint, SQL, VBA, Python (Pandas, NumPy), <a href="#work/hotel">Tableau</a>, <a href="#work/events">AI Workflow Automation</a></span><span lang="zh-Hans">Excel、PowerPoint、SQL、VBA、Python（Pandas/NumPy）、<a href="#work/hotel">Tableau</a>、<a href="#work/studios">视频拍摄剪辑</a></span></p>
+<h3><span lang="en">Languages</span><span lang="zh-Hans">语言</span></h3><p><span lang="en">Cantonese (Native), Mandarin (Native), Minnan Chinese (Native), English (Fluent), Spanish (Basic)</span><span lang="zh-Hans">英语（流利，雅思口语 7.5）、普通话（母语）、粤语（母语）、闽南语（母语）、西班牙语（B1）</span></p>
+<h3><span lang="en">Interests</span><span lang="zh-Hans">兴趣</span></h3><p><span lang="en">PADI Scuba Diver, Piano, Chinese Chess, Archery, Golf, Skiing</span><span lang="zh-Hans">PADI OW 潜水员、ABRSM 5 级钢琴及乐理、象棋、滑雪、高尔夫、射箭</span></p>
+<div class="refs"><a href="#contact"><span lang="en">Get in touch →</span><span lang="zh-Hans">联系我 →</span></a></div>
+</section></div></section>
+<section id="portfolio" hidden>
+<header class="introhead"><h1 class="page-title"><span lang="en">Portfolio</span><span lang="zh-Hans">作品集</span></h1>
+</header>
+<div id="filters"></div>
+<div class="gallery"><div id="allwork"></div></div></section>
+<section id="organization" hidden></section>
+<section id="detail" hidden></section>
+<section id="colophon" class="read" hidden>
+<h1 class="page-title"><span lang="en">About this site</span><span lang="zh-Hans">关于这个网站</span></h1>
+<p><span lang="en">A résumé only has room for a few lines about each project. Here I get to show you what happened in between, and you get to know me a little better.</span><span lang="zh-Hans">简历上，一个项目往往只能写两三行。在这里，我可以慢慢讲讲这几行字背后的故事，也让你多认识我一点。</span></p>
+<p><span lang="en">If there’s something else you’re curious about, use the icons at the bottom right to <a href="#contact">say hello</a>. I’d love to hear your story, too. Maybe we’ll become friends.</span><span lang="zh-Hans">还有什么想知道的，欢迎用右下角的联系方式<a href="#contact">来找我聊聊</a>。我也想听听你的故事，说不定我们就成了朋友。</span></p>
+<div id="site-feedback">
+<p><label for="site-note"><span lang="en">Got an idea for the site or spotted a bug? Leave me a note.</span><span lang="zh-Hans">如果你有更好的点子，或者发现了什么 bug，欢迎在下面给我留言。</span></label></p>
+<div class="hint-line">
+<textarea id="site-note" rows="2" maxlength="290" autocomplete="off"></textarea>
+<div class="hint-actions"><button id="send-note" type="button" disabled><span lang="en">Send note ↑</span><span lang="zh-Hans">发送留言 ↑</span></button></div>
+</div>
+<div id="note-status" class="message-status" role="status"></div>
+</div>
+<p class="farewell">I hope to see you again.<br>Until then, good morning, good afternoon, and good night.</p>
+<div class="credit"><span lang="en">Adapted from <a href="https://github.com/mldangelo/personal-site">Michael D’Angelo’s open-source personal site</a>.</span><span lang="zh-Hans">网站基于 <a href="https://github.com/mldangelo/personal-site">Michael D’Angelo 的开源个人网站</a> 改编。</span> <a href="license.html">MIT License</a></div>
+</section>
+<section id="contact" class="read" hidden>
+<h1 class="page-title"><span lang="en">Get in touch</span><span lang="zh-Hans">联系我</span></h1>
+<p><span lang="en">Want to chat? Feel free to reach out using any of the options below.</span><span lang="zh-Hans">有想进一步聊的话题？欢迎通过以下方式联系我。</span></p>
+<div id="channels"></div>
+<p id="assistant-contact" hidden><span lang="en">If you’d like to set up a call, my AI assistant </span><span lang="zh-Hans">想约个时间聊聊，也可以请我的 AI 助手</span><button type="button" aria-haspopup="dialog"><span lang="en">Qianyu</span><span lang="zh-Hans">千玉</span></button><span lang="en"> can help find a time.</span><span lang="zh-Hans">帮忙安排。</span></p>
+</section>
+<a class="choose-again" hidden href="#welcome"><span lang="en">Choose again</span><span lang="zh-Hans">重新选一次</span></a>
+<footer>
+<div class="footerlinks"><a href="#welcome"><span lang="en">Welcome</span><span lang="zh-Hans">欢迎页</span></a><a href="#site"><span lang="en">About this site</span><span lang="zh-Hans">关于本站</span></a></div>
+<div class="socials"></div>
+</footer>
+<dialog id="contact-card" aria-labelledby="card-title">
+<button type="button" id="dismiss">×</button>
+<h2 id="card-title"></h2>
+<div id="card-content"></div>
+</dialog>
+</main></div></body></html>

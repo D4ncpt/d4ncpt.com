@@ -1,0 +1,18 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Resume originals are for private preview until release review.
+dist/Daniel-*.pdf
+dist/*-excerpt.pdf
+
+/private/
+
+# Local-only compatibility data. Never publish.
+/dist/local-preview/
+
+.vercel/
+.env*
+dist/images/retail.jpg
+dist/images/memo.jpg
+dist/images/ma.jpg
